@@ -1,0 +1,17 @@
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\bin\Debug\net10.0-windows\Prestamo biblioteca.exe
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\bin\Debug\net10.0-windows\Prestamo biblioteca.deps.json
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\bin\Debug\net10.0-windows\Prestamo biblioteca.runtimeconfig.json
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\bin\Debug\net10.0-windows\Prestamo biblioteca.dll
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\bin\Debug\net10.0-windows\Prestamo biblioteca.pdb
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\Prestamo_biblioteca.Form1.resources
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\Prestamo biblioteca.csproj.GenerateResource.cache
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\Prestamo biblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\Prestamo biblioteca.AssemblyInfoInputs.cache
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\Prestamo biblioteca.AssemblyInfo.cs
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\Prestamo biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\Prestamo biblioteca.dll
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\refint\Prestamo biblioteca.dll
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\Prestamo biblioteca.pdb
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\Prestamo biblioteca.genruntimeconfig.cache
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\ref\Prestamo biblioteca.dll
+C:\Users\Windf\Desktop\Segundo parcial de PB\Prestamo biblioteca\obj\Debug\net10.0-windows\Prestamo.F155F325.Up2Date
